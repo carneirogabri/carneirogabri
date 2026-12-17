@@ -1,45 +1,61 @@
-<h2 align="center">GABRIEL CARNEIRO</h2>
-<p align="center">Desenvolvedor Full Stack em formação</p>
+<img src="assets/banner.svg" width="100%" alt="Gabriel Carneiro, desenvolvedor full stack em formação">
+
+<p align="center">
+  <a href="https://github.com/carneirogabri?tab=repositories"><b>REPOSITÓRIOS</b></a> &nbsp;&nbsp; <a href="https://tech-alert.vercel.app"><b>TECH ALERT ONLINE</b></a>
+</p>
+
+```text
+      .        *            .           ✦          .
+   ___|___          .-.            *          .
+  [##|o|##]  - - -  (   )   .            ✦
+      |              `-'        .                  *
+
+gabriel@orbita:~$ whoami
+> estudante de Análise e Desenvolvimento de Sistemas.
+> crio aplicações web da interface ao banco de dados,
+  com foco em soluções úteis para as pessoas.
+
+gabriel@orbita:~$ ls ./trabalho
+front-end/    back-end/    banco-de-dados/    ui-ux/
+```
+
+<p align="center"><b>agora</b> · construindo o Xepa+ em equipe e o Crescit Cura, meu sistema para clínica pediátrica</p>
+
+<img src="assets/projetos.svg" width="100%" alt="Coisas que eu construí">
 
 <table>
 <tr>
-<td width="18%" align="center"><img src="https://img.shields.io/badge/PERFIL-2563EB?style=flat-square" alt="PERFIL" /></td>
-<td>
-
-Estudante de **Análise e Desenvolvimento de Sistemas**. Crio aplicações web da interface ao banco de dados, com foco em soluções úteis para as pessoas.
-
+<td width="50%" valign="top">
+<img src="assets/xepa.svg" width="100%" alt="Xepa+">
+<h3>Xepa+</h3>
+<p>Projeto em equipe contra o desperdício de alimentos: conecta feirantes e consumidores para aproveitar a xepa. Feito em React.</p>
+<p><i>link em breve</i></p>
+</td>
+<td width="50%" valign="top">
+<img src="assets/incoffe.svg" width="100%" alt="InCoffe">
+<h3>InCoffe</h3>
+<p>Landing page de cafeteria, com carrossel de produtos e efeitos de rolagem. HTML, CSS e JavaScript.</p>
+<p><a href="https://github.com/carneirogabri/InCoffe-1">código</a></p>
 </td>
 </tr>
 <tr>
-<td width="18%" align="center"><img src="https://img.shields.io/badge/TECNOLOGIAS-7C3AED?style=flat-square" alt="TECNOLOGIAS" /></td>
-<td>
-
-**Front-end:** <img src="https://img.shields.io/badge/HTML-E34F26?style=flat-square&logo=html5&logoColor=white" alt="HTML" /> <img src="https://img.shields.io/badge/CSS-1572B6?style=flat-square&logo=css&logoColor=white" alt="CSS" /> <img src="https://img.shields.io/badge/JavaScript-F7DF1E?style=flat-square&logo=javascript&logoColor=black" alt="JavaScript" /> <img src="https://img.shields.io/badge/React-087EA4?style=flat-square&logo=react&logoColor=white" alt="React" /> <img src="https://img.shields.io/badge/Vite-646CFF?style=flat-square&logo=vite&logoColor=white" alt="Vite" /><br>
-**Back-end e dados:** <img src="https://img.shields.io/badge/C%23-512BD4?style=flat-square&logo=dotnet&logoColor=white" alt="C#" /> <img src="https://img.shields.io/badge/ASP.NET_Core-512BD4?style=flat-square&logo=dotnet&logoColor=white" alt="ASP.NET Core" /> <img src="https://img.shields.io/badge/MySQL-4479A1?style=flat-square&logo=mysql&logoColor=white" alt="MySQL" /> <img src="https://img.shields.io/badge/Supabase-1C7C54?style=flat-square&logo=supabase&logoColor=white" alt="Supabase" /> <img src="https://img.shields.io/badge/SQL-0F766E?style=flat-square" alt="SQL" /><br>
-**Ferramentas:** <img src="https://img.shields.io/badge/Git-F05032?style=flat-square&logo=git&logoColor=white" alt="Git" /> <img src="https://img.shields.io/badge/Figma-A259FF?style=flat-square&logo=figma&logoColor=white" alt="Figma" />
-
+<td width="50%" valign="top">
+<img src="assets/attention.svg" width="100%" alt="Attention">
+<h3>Attention</h3>
+<p>Descrição em breve.</p>
+<p><i>link em breve</i></p>
 </td>
-</tr>
-<tr>
-<td width="18%" align="center"><img src="https://img.shields.io/badge/PROJETOS-EA580C?style=flat-square" alt="PROJETOS" /></td>
-<td>
-
-**Xepa+** · Projeto em equipe contra o desperdício de alimentos · `React`<br>
-**Attention** · Descrição em breve<br>
-**Crescit Cura** · Gestão para clínica pediátrica · `C#` `MySQL`<br>
-[**Tech Alert**](https://tech-alert.vercel.app) · Dados sobre discriminação no Brasil · `React`<br>
-[**InCoffe**](https://github.com/carneirogabri/InCoffe-1) · Landing page de cafeteria · `JavaScript`
-
-</td>
-</tr>
-<tr>
-<td width="18%" align="center"><img src="https://img.shields.io/badge/GITHUB-16A34A?style=flat-square" alt="GITHUB" /></td>
-<td>
-
-<a href="https://github.com/carneirogabri"><img src="https://img.shields.io/badge/carneirogabri-181717?style=flat-square&logo=github" alt="GitHub" /></a>
-<img src="https://komarev.com/ghpvc/?username=carneirogabri&style=flat-square&color=2563EB&label=VIEWS" alt="Visualizações do perfil" />
-<a href="https://github.com/carneirogabri?tab=followers"><img src="https://img.shields.io/github/followers/carneirogabri?style=flat-square&label=SEGUIDORES&color=16A34A" alt="Seguidores" /></a>
-
+<td width="50%" valign="top">
+<img src="assets/techalert.svg" width="100%" alt="Tech Alert">
+<h3>Tech Alert</h3>
+<p>Dados e conscientização sobre discriminação e violência no Brasil. Feito em React.</p>
+<p><a href="https://tech-alert.vercel.app">visitar</a> · <a href="https://github.com/carneirogabri/Tech-Alert">código</a></p>
 </td>
 </tr>
 </table>
+
+<p align="center">+ Crescit Cura, gestão para clínica pediátrica (C#, ASP.NET Core e MySQL) ✦</p>
+
+<img src="assets/toolbox.svg" width="100%" alt="Meu arsenal">
+
+<p align="center"><img src="https://skillicons.dev/icons?i=html,css,js,react,vite,cs,dotnet,mysql,supabase,git,vercel,figma" alt="HTML, CSS, JavaScript, React, Vite, C#, .NET, MySQL, Supabase, Git, Vercel e Figma"></p>
