@@ -26,13 +26,13 @@ front-end/    back-end/    banco-de-dados/    ui-ux/
 <table>
 <tr>
 <td width="50%" valign="top">
-<a href="https://xepamais.com.br/"><img src="assets/xepa.svg" width="100%" alt="Xepa+"></a>
+<a href="https://xepamais.com.br/"><img src="assets/xepa.jpg" width="100%" alt="Xepa+"></a>
 <h3>Xepa+</h3>
 <p>Projeto em equipe contra o desperdício de alimentos: conecta feirantes e consumidores para aproveitar a xepa. Feito em React.</p>
 <p><a href="https://xepamais.com.br/">visitar</a></p>
 </td>
 <td width="50%" valign="top">
-<a href="https://projeto-uc-1-ashy.vercel.app/"><img src="assets/incoffe.svg" width="100%" alt="InCoffe"></a>
+<a href="https://projeto-uc-1-ashy.vercel.app/"><img src="assets/incoffe.jpg" width="100%" alt="InCoffe"></a>
 <h3>InCoffe</h3>
 <p>Landing page de cafeteria, com carrossel de produtos e efeitos de rolagem. HTML, CSS e JavaScript.</p>
 <p><a href="https://projeto-uc-1-ashy.vercel.app/">visitar</a> · <a href="https://github.com/carneirogabri/InCoffe-1">código</a></p>
@@ -40,13 +40,13 @@ front-end/    back-end/    banco-de-dados/    ui-ux/
 </tr>
 <tr>
 <td width="50%" valign="top">
-<a href="https://attentionweb.vercel.app/"><img src="assets/attention.svg" width="100%" alt="Attention"></a>
+<a href="https://attentionweb.vercel.app/"><img src="assets/attention.jpg" width="100%" alt="Attention"></a>
 <h3>Attention</h3>
-<p>Descrição em breve.</p>
+<p>Conecta famílias a acompanhantes terapêuticos e reúne informações confiáveis sobre o Transtorno do Espectro Autista (TEA).</p>
 <p><a href="https://attentionweb.vercel.app/">visitar</a></p>
 </td>
 <td width="50%" valign="top">
-<a href="https://tech-alert.vercel.app/"><img src="assets/techalert.svg" width="100%" alt="Tech Alert"></a>
+<a href="https://tech-alert.vercel.app/"><img src="assets/techalert.jpg" width="100%" alt="Tech Alert"></a>
 <h3>Tech Alert</h3>
 <p>Dados e conscientização sobre discriminação e violência no Brasil. Feito em React.</p>
 <p><a href="https://tech-alert.vercel.app/">visitar</a> · <a href="https://github.com/carneirogabri/Tech-Alert">código</a></p>
