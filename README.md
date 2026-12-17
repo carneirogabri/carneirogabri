@@ -1,60 +1,45 @@
-<h1 align="center">Gabriel Carneiro</h1>
-<p align="center"><b>Desenvolvedor Full Stack em formação</b> · Análise e Desenvolvimento de Sistemas</p>
-
-<p align="center">
-  <img alt="Visualizações do perfil" src="https://komarev.com/ghpvc/?username=carneirogabri&style=for-the-badge&color=6366F1&label=VIEWS" />
-  <a href="https://github.com/carneirogabri?tab=followers"><img alt="Seguidores" src="https://img.shields.io/github/followers/carneirogabri?style=for-the-badge&logo=github&label=SEGUIDORES&color=6366F1" /></a>
-</p>
-
-## 👋 Sobre mim
-
-Transformo ideias em aplicações web, da interface ao banco de dados, com foco em soluções que façam diferença na vida das pessoas.
-
-## 🧰 Tecnologias
-
-<p align="center">
-  <img alt="HTML, CSS, JavaScript, React, Vite, C#, .NET, MySQL, Supabase, Git e Figma" src="https://skillicons.dev/icons?i=html,css,js,react,vite,cs,dotnet,mysql,supabase,git,figma" />
-</p>
-
-## 🚀 Projetos
+<h2 align="center">GABRIEL CARNEIRO</h2>
+<p align="center">Desenvolvedor Full Stack em formação</p>
 
 <table>
-  <tr>
-    <td width="50%" valign="top">
-      <h3>🥬 Xepa+</h3>
-      <p>Projeto em equipe que conecta feirantes e consumidores contra o desperdício de alimentos.</p>
-      <p><code>HTML · CSS · JavaScript · React · Figma</code></p>
-    </td>
-    <td width="50%" valign="top">
-      <h3>🎯 Attention</h3>
-      <p>Mais detalhes em breve.</p>
-    </td>
-  </tr>
-  <tr>
-    <td width="50%" valign="top">
-      <h3>🏥 Crescit Cura</h3>
-      <p>Sistema de gestão para clínica pediátrica (projeto acadêmico).</p>
-      <p><code>JavaScript · C# · ASP.NET Core · MySQL</code></p>
-    </td>
-    <td width="50%" valign="top">
-      <h3>🚨 Tech Alert</h3>
-      <p>Dados sobre discriminação no Brasil e representatividade na tecnologia.</p>
-      <p><code>React · Vite</code></p>
-      <a href="https://tech-alert.vercel.app">Ver site ↗</a>
-    </td>
-  </tr>
-  <tr>
-    <td width="50%" valign="top">
-      <h3>☕ InCoffe</h3>
-      <p>Landing page responsiva de cafeteria.</p>
-      <p><code>HTML · CSS · JavaScript</code></p>
-      <a href="https://github.com/carneirogabri/InCoffe-1">Ver código ↗</a>
-    </td>
-  </tr>
+<tr>
+<td width="18%" align="center"><img src="https://img.shields.io/badge/PERFIL-2563EB?style=flat-square" alt="PERFIL" /></td>
+<td>
+
+Estudante de **Análise e Desenvolvimento de Sistemas**. Crio aplicações web da interface ao banco de dados, com foco em soluções úteis para as pessoas.
+
+</td>
+</tr>
+<tr>
+<td width="18%" align="center"><img src="https://img.shields.io/badge/TECNOLOGIAS-7C3AED?style=flat-square" alt="TECNOLOGIAS" /></td>
+<td>
+
+**Front-end:** <img src="https://img.shields.io/badge/HTML-E34F26?style=flat-square&logo=html5&logoColor=white" alt="HTML" /> <img src="https://img.shields.io/badge/CSS-1572B6?style=flat-square&logo=css&logoColor=white" alt="CSS" /> <img src="https://img.shields.io/badge/JavaScript-F7DF1E?style=flat-square&logo=javascript&logoColor=black" alt="JavaScript" /> <img src="https://img.shields.io/badge/React-087EA4?style=flat-square&logo=react&logoColor=white" alt="React" /> <img src="https://img.shields.io/badge/Vite-646CFF?style=flat-square&logo=vite&logoColor=white" alt="Vite" /><br>
+**Back-end e dados:** <img src="https://img.shields.io/badge/C%23-512BD4?style=flat-square&logo=dotnet&logoColor=white" alt="C#" /> <img src="https://img.shields.io/badge/ASP.NET_Core-512BD4?style=flat-square&logo=dotnet&logoColor=white" alt="ASP.NET Core" /> <img src="https://img.shields.io/badge/MySQL-4479A1?style=flat-square&logo=mysql&logoColor=white" alt="MySQL" /> <img src="https://img.shields.io/badge/Supabase-1C7C54?style=flat-square&logo=supabase&logoColor=white" alt="Supabase" /> <img src="https://img.shields.io/badge/SQL-0F766E?style=flat-square" alt="SQL" /><br>
+**Ferramentas:** <img src="https://img.shields.io/badge/Git-F05032?style=flat-square&logo=git&logoColor=white" alt="Git" /> <img src="https://img.shields.io/badge/Figma-A259FF?style=flat-square&logo=figma&logoColor=white" alt="Figma" />
+
+</td>
+</tr>
+<tr>
+<td width="18%" align="center"><img src="https://img.shields.io/badge/PROJETOS-EA580C?style=flat-square" alt="PROJETOS" /></td>
+<td>
+
+**Xepa+** · Projeto em equipe contra o desperdício de alimentos · `React`<br>
+**Attention** · Descrição em breve<br>
+**Crescit Cura** · Gestão para clínica pediátrica · `C#` `MySQL`<br>
+[**Tech Alert**](https://tech-alert.vercel.app) · Dados sobre discriminação no Brasil · `React`<br>
+[**InCoffe**](https://github.com/carneirogabri/InCoffe-1) · Landing page de cafeteria · `JavaScript`
+
+</td>
+</tr>
+<tr>
+<td width="18%" align="center"><img src="https://img.shields.io/badge/GITHUB-16A34A?style=flat-square" alt="GITHUB" /></td>
+<td>
+
+<a href="https://github.com/carneirogabri"><img src="https://img.shields.io/badge/carneirogabri-181717?style=flat-square&logo=github" alt="GitHub" /></a>
+<img src="https://komarev.com/ghpvc/?username=carneirogabri&style=flat-square&color=2563EB&label=VIEWS" alt="Visualizações do perfil" />
+<a href="https://github.com/carneirogabri?tab=followers"><img src="https://img.shields.io/github/followers/carneirogabri?style=flat-square&label=SEGUIDORES&color=16A34A" alt="Seguidores" /></a>
+
+</td>
+</tr>
 </table>
-
-## 📊 Atividade
-
-<p align="center">
-  <img alt="Sequência de contribuições" src="https://streak-stats.demolab.com?user=carneirogabri&theme=tokyonight&locale=pt_BR&hide_border=true" />
-</p>
