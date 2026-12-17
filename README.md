@@ -1,7 +1,7 @@
 <img src="assets/banner.svg" width="100%" alt="Gabriel Carneiro, desenvolvedor full stack em formação">
 
 <p align="center">
-  <a href="https://github.com/carneirogabri?tab=repositories"><b>REPOSITÓRIOS</b></a> &nbsp;&nbsp; <a href="https://tech-alert.vercel.app"><b>TECH ALERT ONLINE</b></a>
+  <a href="https://github.com/carneirogabri?tab=repositories"><b>REPOSITÓRIOS</b></a> &nbsp;&nbsp; <a href="https://xepamais.com.br/"><b>XEPA+</b></a> &nbsp;&nbsp; <a href="https://projeto-uc-1-ashy.vercel.app/"><b>INCOFFE</b></a> &nbsp;&nbsp; <a href="https://attentionweb.vercel.app/"><b>ATTENTION</b></a> &nbsp;&nbsp; <a href="https://tech-alert.vercel.app/"><b>TECH ALERT</b></a>
 </p>
 
 ```text
@@ -26,30 +26,30 @@ front-end/    back-end/    banco-de-dados/    ui-ux/
 <table>
 <tr>
 <td width="50%" valign="top">
-<img src="assets/xepa.svg" width="100%" alt="Xepa+">
+<a href="https://xepamais.com.br/"><img src="assets/xepa.svg" width="100%" alt="Xepa+"></a>
 <h3>Xepa+</h3>
 <p>Projeto em equipe contra o desperdício de alimentos: conecta feirantes e consumidores para aproveitar a xepa. Feito em React.</p>
-<p><i>link em breve</i></p>
+<p><a href="https://xepamais.com.br/">visitar</a></p>
 </td>
 <td width="50%" valign="top">
-<img src="assets/incoffe.svg" width="100%" alt="InCoffe">
+<a href="https://projeto-uc-1-ashy.vercel.app/"><img src="assets/incoffe.svg" width="100%" alt="InCoffe"></a>
 <h3>InCoffe</h3>
 <p>Landing page de cafeteria, com carrossel de produtos e efeitos de rolagem. HTML, CSS e JavaScript.</p>
-<p><a href="https://github.com/carneirogabri/InCoffe-1">código</a></p>
+<p><a href="https://projeto-uc-1-ashy.vercel.app/">visitar</a> · <a href="https://github.com/carneirogabri/InCoffe-1">código</a></p>
 </td>
 </tr>
 <tr>
 <td width="50%" valign="top">
-<img src="assets/attention.svg" width="100%" alt="Attention">
+<a href="https://attentionweb.vercel.app/"><img src="assets/attention.svg" width="100%" alt="Attention"></a>
 <h3>Attention</h3>
 <p>Descrição em breve.</p>
-<p><i>link em breve</i></p>
+<p><a href="https://attentionweb.vercel.app/">visitar</a></p>
 </td>
 <td width="50%" valign="top">
-<img src="assets/techalert.svg" width="100%" alt="Tech Alert">
+<a href="https://tech-alert.vercel.app/"><img src="assets/techalert.svg" width="100%" alt="Tech Alert"></a>
 <h3>Tech Alert</h3>
 <p>Dados e conscientização sobre discriminação e violência no Brasil. Feito em React.</p>
-<p><a href="https://tech-alert.vercel.app">visitar</a> · <a href="https://github.com/carneirogabri/Tech-Alert">código</a></p>
+<p><a href="https://tech-alert.vercel.app/">visitar</a> · <a href="https://github.com/carneirogabri/Tech-Alert">código</a></p>
 </td>
 </tr>
 </table>
