@@ -59,3 +59,12 @@ front-end/    back-end/    banco-de-dados/    ui-ux/
 <img src="assets/toolbox.svg" width="100%" alt="Meu arsenal">
 
 <p align="center"><img src="https://skillicons.dev/icons?i=html,css,js,react,vite,cs,dotnet,mysql,supabase,git,vercel,figma" alt="HTML, CSS, JavaScript, React, Vite, C#, .NET, MySQL, Supabase, Git, Vercel e Figma"></p>
+</td>
+</tr>
+</table>
+
+<p align="center">+ Crescit Cura, gestão para clínica pediátrica (C#, ASP.NET Core e MySQL) ✦</p>
+
+<img src="assets/toolbox.svg" width="100%" alt="Meu arsenal">
+
+<p align="center"><img src="https://skillicons.dev/icons?i=html,css,js,react,vite,cs,dotnet,mysql,supabase,git,vercel,figma" alt="HTML, CSS, JavaScript, React, Vite, C#, .NET, MySQL, Supabase, Git, Vercel e Figma"></p>
